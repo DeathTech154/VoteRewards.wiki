@@ -1,9 +1,10 @@
-Admin commands:  
+# Admin commands:  
 /vrcreateuser username      - Creates a new user account with the given name.  
 /vrsetmybalance             - Changes your own balance.  
 /vrsetbalance username      - Changes your target's balance.  
 /vrawardvote username,value - Award a user a vote as if they voted.  
-User Commands:
+
+# User Commands:  
 /vrmybalance                        - Displayes your VR bank account value.  
 /vrbalance username                 - Displayes the targets VR bank account value.  
 /vrbuyskill quantity                - Attempts to buy skillpoints with VR currency.  
