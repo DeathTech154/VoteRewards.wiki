@@ -47,4 +47,4 @@ Configure the mod by following the configuration guide on GitHub.
 Start the game.
 
 # **Configuration Instructions:**
-[**Link**](configure_mod)
+[**Link**](Configure Mod)
