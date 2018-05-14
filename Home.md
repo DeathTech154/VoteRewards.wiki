@@ -47,4 +47,4 @@ Configure the mod by following the configuration guide on GitHub.
 Start the game.
 
 # **Configuration Instructions:**
-[**Link**](Configure Mod)
+[**Go to mod configuration page.**](https://github.com/DeathTech154/VoteRewards/wiki/Configure-Mod)
