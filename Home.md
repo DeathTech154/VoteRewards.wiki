@@ -46,4 +46,5 @@ Move the mods & storage folders contained within, into the "Eco_Data/Server/Mods
 Configure the mod by following the configuration guide on GitHub.
 Start the game.
 
-[**Configuration Instructions**](configure_mod)
+# **Configuration Instructions:**
+[**Link**](configure_mod)
