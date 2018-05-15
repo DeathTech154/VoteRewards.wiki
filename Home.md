@@ -8,7 +8,7 @@ And in turn, also allows players to retrieve in-game rewards for their loving de
 
 0.7.3.3: Working Fine
 
-0.7.4+ : Untested
+0.7.4+ : Working Fine
 
 # Features List:
 
