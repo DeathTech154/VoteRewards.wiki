@@ -31,7 +31,7 @@ Reward players with **in-game items**. (The server owner defines the list and va
 Automatic vote redeemer does not work for SteamID votes, however, can be done manually with the "/vrvotecheck 1" command.
 # Known Mod Conflicts:
 
-None.
+Conflicts with ClayC's Clays mod pack voting system.
 # Install Instructions:
 ## Server:
 
