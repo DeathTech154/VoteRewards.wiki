@@ -1,5 +1,9 @@
 **# Vote Rewards Configuration Guide**
 
+# The Quicker suggestion of a video guide.
+Link also comes with the download of the mod.
+https://youtu.be/IJ0JHDVTy4Q
+
 # Configuring the config file
 
 Navigate to your server folder.
